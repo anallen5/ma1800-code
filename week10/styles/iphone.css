@@ -1,0 +1,42 @@
+body {
+    font-family: monospace;
+    background-color: rgb(189, 197, 204);
+}
+
+main {
+    width: 340px;
+    height: 580px;
+    margin: 50px auto;
+    position: relative;
+
+}
+
+main img {
+    width: 340px;
+    height: 580px;
+    position:absolute;
+    top: 0;
+    left: 0;
+}
+
+#iphone {
+    background-color: lightgrey;
+    width: 231px;
+    height:411px;
+    position: relative;
+    left: 50px;
+    top: 79px;
+    overflow: auto;
+    border-radius: 3px;
+    padding: 3px;
+    scrollbar-width: thin;
+}
+
+video, iframe {
+    width: 100%;
+}
+
+.video-box {
+    margin-bottom: 40px;
+    margin-left: 4px;
+}

@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(141, 153, 163);
+    font-family: 'Courier New', Courier, monospace;
+    color:rgb(10, 10, 83);
+    font-size: 2rem;
+}
+
+#content {
+    width:600px;
+    margin:0 auto;
+}
+
+.image-container {
+    width: 300px;
+    position: relative;
+    display: inline-block;
+}
+
+.image-container img {
+    width: 100%;
+}
+
+.hidden {
+    position:absolute;
+    top: 0;
+    left:0;
+    opacity:0;
+    z-index: 9;
+    cursor:pointer;
+}
+
+.hidden:hover {
+    animation: fadein 2s linear forwards;
+    
+}
+
+.hidden:not(:hover) {
+    animation: fadeout 2s linear forwards;
+}
+
+@keyframes fadein {
+    0% {opacity: 0%;}
+    100% {opacity: 100%;}
+}
+
+@keyframes fadeout {
+    0% {opacity: 100%;}
+    100% {opacity: 0%;}
+}
